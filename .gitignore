@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Environment & Secrets
+.env
+*.local.env
+
+# Databases
+*.sqlite3
+db.sqlite3
+
+# Media & Static
+backend/media/
+backend/staticfiles/
+
+# ML Artifacts (keep scripts, ignore large binaries if desired)
+backend/ml_artifacts/*.joblib
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

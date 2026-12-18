@@ -1,0 +1,14 @@
+Django==6.1.4
+djangorestframework==3.18.3
+djangorestframework-simplejwt==5.5.1
+django-cors-headers==4.9.0
+channels==4.3.2
+channels-redis==4.3.0
+daphne==4.2.3
+psycopg[binary]==3.3.10
+python-dotenv==1.2.4
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.10.0
+joblib==1.6.0
+matplotlib==3.11.2

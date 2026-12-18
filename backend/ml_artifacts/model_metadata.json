@@ -1,0 +1,54 @@
+{
+  "model_version": "rf-multi-20261218112341",
+  "dataset_source": "bootstrap_historical_csv",
+  "real_event_rows": 0,
+  "total_training_rows": 200,
+  "total_test_rows": 50,
+  "overall_mae": 0.798,
+  "overall_rmse": 1.017,
+  "overall_r2": 0.964,
+  "per_target_metrics": {
+    "actual_head_chefs": {
+      "mae": 0.022,
+      "rmse": 0.088,
+      "r2": 0.984
+    },
+    "actual_assistant_chefs": {
+      "mae": 0.956,
+      "rmse": 1.207,
+      "r2": 0.941
+    },
+    "actual_kitchen_workers": {
+      "mae": 0.892,
+      "rmse": 1.102,
+      "r2": 0.955
+    },
+    "actual_serving_staff": {
+      "mae": 1.32,
+      "rmse": 1.67,
+      "r2": 0.974
+    }
+  },
+  "feature_importances": {
+    "expected_guest_count": 0.9297,
+    "avg_menu_complexity": 0.045,
+    "duration_hours": 0.0148,
+    "menu_item_count": 0.0025,
+    "food_category_VEG": 0.002,
+    "food_category_MIXED": 0.0016,
+    "function_category_BIRTHDAY": 0.0007,
+    "function_category_WEDDING": 0.0007,
+    "function_category_FESTIVAL": 0.0006,
+    "food_category_NON_VEG": 0.0005,
+    "food_category_VEGAN": 0.0005,
+    "function_category_CONFERENCE": 0.0005,
+    "function_category_CORPORATE": 0.0004,
+    "function_category_PRIVATE_DINNER": 0.0004
+  },
+  "artifacts": {
+    "model_file": "workforce_model.joblib",
+    "actual_vs_predicted_plot": "actual_vs_predicted.png",
+    "feature_importance_plot": "feature_importance.png"
+  },
+  "trained_at": "2026-12-18T11:23:41.018182+00:00"
+}
